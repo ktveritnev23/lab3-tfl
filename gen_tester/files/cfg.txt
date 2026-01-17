@@ -1,0 +1,5 @@
+S -> a b S b b S 
+S -> b a a T a a a
+T -> T a T 
+T -> b b
+T -> ε
